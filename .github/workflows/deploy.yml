@@ -43,7 +43,7 @@ jobs:
       # Pinned to match chptrs-platform's shared workflow. Newer Kamal wants a newer
       # kamal-proxy, and upgrading that restarts the proxy for every app on chptrs-1.
       - name: Install Kamal
-        run: gem install kamal -v 2.12.0 --no-document
+        run: gem install kamal -v 2.13.0 --no-document
 
       - uses: docker/setup-buildx-action@v4
 
